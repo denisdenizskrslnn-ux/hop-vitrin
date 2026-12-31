@@ -1,6 +1,6 @@
 # Hop Vitrin
 
-Ürün fotoğrafından 15 saniyelik Türkçe tanıtım videosu. Bu depo web sitesinin kendisidir, GitHub Pages ile yayınlanır.
+Ürün fotoğrafından 30 saniyelik Türkçe tanıtım videosu. Bu depo web sitesinin kendisidir, GitHub Pages ile yayınlanır.
 
 Sayfa açılınca kepenk kalkar, dokuz örnek ürün vitrine sekerek girer. Dükkân ve ürünler Blender'da modellendi, ışığı dokulara pişirildi, tarayıcıda three.js ile çiziliyor.
 
